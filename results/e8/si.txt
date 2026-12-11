@@ -1,0 +1,6 @@
+history: 1946 committed, 1895 aborted, 0 unknown (crashed); 2374 reads; 5449 dependency edges
+  G2                   75
+      e.g. T4916 -rw-> T4919 -rw-> T4916   (component of 2 txns)
+      e.g. T4887 -rw-> T4896 -rw-> T4887   (component of 4 txns)
+      e.g. T4838 -rw-> T4847 -rw-> T4838   (component of 5 txns)
+snapshot isolation: VALID    serializable: INVALID

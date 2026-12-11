@@ -1,0 +1,22 @@
+{
+ "history": "results/e8/serializable-crash.jsonl",
+ "txns": {
+  "ok": 340,
+  "fail": 357,
+  "info": 25
+ },
+ "keys": 8,
+ "reads_checked": 379,
+ "edges": 840,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 0
+ },
+ "anomaly_counts": {},
+ "examples": {},
+ "snapshot_isolation": "VALID",
+ "serializable": "VALID"
+}

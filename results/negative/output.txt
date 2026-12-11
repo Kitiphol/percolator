@@ -1,0 +1,19 @@
+seeded 100 accounts x 1000 at ts 3
+== crash point after-primary-commit
+== crash point mid-secondaries
+== final audit
+{"snapshot":1502,"sum":99988,"expected":100000,"negative":0,"locks_left_after_audit":0,"ok":false}
+== crash outcomes (E2)
+ATOMICITY VIOLATION after-primary-commit 167 acct:0069,acct:0073,acct:0078: [Committed(177), Committed(177), RolledBack]
+ATOMICITY VIOLATION after-primary-commit 194 acct:0031,acct:0070,acct:0085: [Committed(195), RolledBack, RolledBack]
+ATOMICITY VIOLATION after-primary-commit 401 acct:0001,acct:0027,acct:0029: [Committed(427), Committed(427), RolledBack]
+ATOMICITY VIOLATION after-primary-commit 422 acct:0014,acct:0042,acct:0093: [Committed(439), RolledBack, Committed(439)]
+ATOMICITY VIOLATION after-primary-commit 447 acct:0023,acct:0032,acct:0063: [Committed(458), RolledBack, RolledBack]
+ATOMICITY VIOLATION mid-secondaries 1307 acct:0008,acct:0061,acct:0099: [Committed(1318), Committed(1318), RolledBack]
+ATOMICITY VIOLATION mid-secondaries 1452 acct:0026,acct:0087,acct:0097: [Committed(1458), Committed(1458), RolledBack]
+ATOMICITY VIOLATION mid-secondaries 1500 acct:0027,acct:0051,acct:0092: [Committed(1501), Committed(1501), RolledBack]
+| crash point | crashes | all keys committed | all keys rolled back | partial (atomicity bug) | unexpected outcome |
+|---|---|---|---|---|---|
+| after-primary-commit | 16 | 11 | 0 | 5 | 5 |
+| mid-secondaries | 16 | 13 | 0 | 3 | 3 |
+{"audits": 8, "audits_ok": 1, "worker_processes_finished": 0, "committed_in_finished_procs": 0, "conflicts": 0, "errors": 0, "crashes": 32}

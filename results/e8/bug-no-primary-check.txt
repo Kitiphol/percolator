@@ -1,0 +1,8 @@
+history: 2690 committed, 2020 aborted, 242 unknown (crashed); 3328 reads; 7675 dependency edges
+  lost-append          1
+      e.g. T3339 committed but its append(s) [37006000006] are missing
+  G2                   94
+      e.g. T6919 -rw-> T6921 -rw-> T6897 -rw-> T6898 -wr-> T6919   (component of 4 txns)
+      e.g. T6834 -rw-> T6813 -rw-> T6816 -wr-> T6834   (component of 3 txns)
+      e.g. T6654 -rw-> T6655 -ww-> T6665 -ww-> T6677 -rw-> T6654   (component of 6 txns)
+snapshot isolation: INVALID    serializable: INVALID

@@ -1,0 +1,4 @@
+{"snapshot":4,"sum":100000,"expected":100000,"negative":0,"locks_left_after_audit":5,"ok":true}
+{"snapshot":250,"sum":100008,"expected":100000,"negative":0,"locks_left_after_audit":2,"ok":false}
+{"snapshot":422,"sum":99993,"expected":100000,"negative":0,"locks_left_after_audit":2,"ok":false}
+{"snapshot":867,"sum":100008,"expected":100000,"negative":0,"locks_left_after_audit":7,"ok":false}

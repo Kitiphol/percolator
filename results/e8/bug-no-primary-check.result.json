@@ -1,0 +1,34 @@
+{
+ "history": "results/e8/bug-no-primary-check.jsonl",
+ "txns": {
+  "ok": 2690,
+  "fail": 2020,
+  "info": 242
+ },
+ "keys": 8,
+ "reads_checked": 3328,
+ "edges": 7675,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 94
+ },
+ "anomaly_counts": {
+  "lost-append": 1,
+  "G2": 94
+ },
+ "examples": {
+  "lost-append": [
+   "T3339 committed but its append(s) [37006000006] are missing"
+  ],
+  "G2": [
+   "T6919 -rw-> T6921 -rw-> T6897 -rw-> T6898 -wr-> T6919   (component of 4 txns)",
+   "T6834 -rw-> T6813 -rw-> T6816 -wr-> T6834   (component of 3 txns)",
+   "T6654 -rw-> T6655 -ww-> T6665 -ww-> T6677 -rw-> T6654   (component of 6 txns)"
+  ]
+ },
+ "snapshot_isolation": "INVALID",
+ "serializable": "INVALID"
+}

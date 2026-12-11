@@ -1,0 +1,46 @@
+{
+ "history": "results/e8/bug-ignore-locks.jsonl",
+ "txns": {
+  "ok": 1906,
+  "fail": 1935,
+  "info": 0
+ },
+ "keys": 8,
+ "reads_checked": 2365,
+ "edges": 5424,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 2,
+  "G2": 74
+ },
+ "anomaly_counts": {
+  "lost-append": 2,
+  "G2": 74,
+  "G-single": 2,
+  "snapshot-timestamp": 10
+ },
+ "examples": {
+  "lost-append": [
+   "T564 committed but its append(s) [2007000032] are missing",
+   "T1207 committed but its append(s) [2006000082] are missing"
+  ],
+  "G2": [
+   "T4858 -rw-> T4855 -rw-> T4858   (component of 3 txns)",
+   "T4826 -rw-> T4827 -rw-> T4826   (component of 7 txns)",
+   "T4800 -rw-> T4792 -wr-> T4812 -rw-> T4800   (component of 3 txns)"
+  ],
+  "G-single": [
+   "T4808 -rw-> T4788 -ww-> T4808   (component of 3 txns)",
+   "T1047 -rw-> T1019 -ww-> T1047   (component of 5 txns)"
+  ],
+  "snapshot-timestamp": [
+   "T150 (start 150) missed 1001000007 on la:2, committed at 149 before its snapshot",
+   "T807 (start 807) missed 2000000048 on la:6, committed at 805 before its snapshot",
+   "T809 (start 809) missed 2000000048 on la:6, committed at 805 before its snapshot"
+  ]
+ },
+ "snapshot_isolation": "INVALID",
+ "serializable": "INVALID"
+}

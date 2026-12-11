@@ -1,0 +1,22 @@
+{
+ "history": "results/e8/serializable.jsonl",
+ "txns": {
+  "ok": 1722,
+  "fail": 2119,
+  "info": 0
+ },
+ "keys": 8,
+ "reads_checked": 1897,
+ "edges": 4332,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 0
+ },
+ "anomaly_counts": {},
+ "examples": {},
+ "snapshot_isolation": "VALID",
+ "serializable": "VALID"
+}

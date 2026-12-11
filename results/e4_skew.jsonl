@@ -1,0 +1,3 @@
+{"mode":"plain-SI","trials":100,"both_committed":100,"one_committed":0,"aborts":0,"rule_violated":100}
+{"mode":"promote-read-to-write","trials":100,"both_committed":0,"one_committed":100,"aborts":100,"rule_violated":0}
+{"mode":"serializable","trials":100,"both_committed":0,"one_committed":100,"aborts":100,"rule_violated":0}

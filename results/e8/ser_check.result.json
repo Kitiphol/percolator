@@ -1,0 +1,22 @@
+{
+ "history": "results/e8/ser_check.jsonl",
+ "txns": {
+  "ok": 836,
+  "fail": 1085,
+  "info": 0
+ },
+ "keys": 8,
+ "reads_checked": 932,
+ "edges": 2145,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 0
+ },
+ "anomaly_counts": {},
+ "examples": {},
+ "snapshot_isolation": "VALID",
+ "serializable": "VALID"
+}

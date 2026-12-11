@@ -1,0 +1,16 @@
+history: 1906 committed, 1935 aborted, 0 unknown (crashed); 2365 reads; 5424 dependency edges
+  lost-append          2
+      e.g. T564 committed but its append(s) [2007000032] are missing
+      e.g. T1207 committed but its append(s) [2006000082] are missing
+  G2                   74
+      e.g. T4858 -rw-> T4855 -rw-> T4858   (component of 3 txns)
+      e.g. T4826 -rw-> T4827 -rw-> T4826   (component of 7 txns)
+      e.g. T4800 -rw-> T4792 -wr-> T4812 -rw-> T4800   (component of 3 txns)
+  G-single             2
+      e.g. T4808 -rw-> T4788 -ww-> T4808   (component of 3 txns)
+      e.g. T1047 -rw-> T1019 -ww-> T1047   (component of 5 txns)
+  snapshot-timestamp   10
+      e.g. T150 (start 150) missed 1001000007 on la:2, committed at 149 before its snapshot
+      e.g. T807 (start 807) missed 2000000048 on la:6, committed at 805 before its snapshot
+      e.g. T809 (start 809) missed 2000000048 on la:6, committed at 805 before its snapshot
+snapshot isolation: INVALID    serializable: INVALID

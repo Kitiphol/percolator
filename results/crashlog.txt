@@ -1,0 +1,16 @@
+after-primary-commit 8 acct:0014,acct:0061,acct:0069
+after-primary-commit 196 acct:0029,acct:0039,acct:0097
+after-primary-commit 255 acct:0000,acct:0060,acct:0065
+after-primary-commit 282 acct:0002,acct:0014,acct:0044
+after-primary-commit 298 acct:0024,acct:0060,acct:0095
+after-primary-commit 316 acct:0004,acct:0013,acct:0074
+after-primary-commit 362 acct:0023,acct:0059,acct:0065
+after-primary-commit 380 acct:0060,acct:0085,acct:0095
+mid-secondaries 442 acct:0002,acct:0016,acct:0044
+mid-secondaries 450 acct:0026,acct:0059,acct:0087
+mid-secondaries 464 acct:0025,acct:0076,acct:0091
+mid-secondaries 474 acct:0011,acct:0083,acct:0085
+mid-secondaries 731 acct:0006,acct:0048,acct:0083
+mid-secondaries 739 acct:0053,acct:0064,acct:0091
+mid-secondaries 835 acct:0027,acct:0029,acct:0056
+mid-secondaries 885 acct:0033,acct:0062,acct:0076

@@ -1,0 +1,6 @@
+history: 479 committed, 355 aborted, 30 unknown (crashed); 584 reads; 1304 dependency edges
+  G2                   15
+      e.g. T1068 -rw-> T1047 -ww-> T1078 -rw-> T1068   (component of 18 txns)
+      e.g. T912 -rw-> T911 -rw-> T912   (component of 2 txns)
+      e.g. T773 -rw-> T766 -rw-> T773   (component of 2 txns)
+snapshot isolation: VALID    serializable: INVALID

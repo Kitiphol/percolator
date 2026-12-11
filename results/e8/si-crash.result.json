@@ -1,0 +1,30 @@
+{
+ "history": "results/e8/si-crash.jsonl",
+ "txns": {
+  "ok": 479,
+  "fail": 355,
+  "info": 30
+ },
+ "keys": 8,
+ "reads_checked": 584,
+ "edges": 1304,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 15
+ },
+ "anomaly_counts": {
+  "G2": 15
+ },
+ "examples": {
+  "G2": [
+   "T1068 -rw-> T1047 -ww-> T1078 -rw-> T1068   (component of 18 txns)",
+   "T912 -rw-> T911 -rw-> T912   (component of 2 txns)",
+   "T773 -rw-> T766 -rw-> T773   (component of 2 txns)"
+  ]
+ },
+ "snapshot_isolation": "VALID",
+ "serializable": "INVALID"
+}

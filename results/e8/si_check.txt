@@ -1,0 +1,6 @@
+history: 949 committed, 972 aborted, 0 unknown (crashed); 1150 reads; 2662 dependency edges
+  G2                   35
+      e.g. T2423 -rw-> T2422 -rw-> T2423   (component of 5 txns)
+      e.g. T2349 -rw-> T2344 -ww-> T2361 -rw-> T2349   (component of 11 txns)
+      e.g. T2238 -rw-> T2239 -wr-> T2264 -rw-> T2238   (component of 5 txns)
+snapshot isolation: VALID    serializable: INVALID

@@ -1,0 +1,3 @@
+history: 836 committed, 1085 aborted, 0 unknown (crashed); 932 reads; 2145 dependency edges
+  no anomalies
+snapshot isolation: VALID    serializable: VALID

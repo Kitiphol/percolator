@@ -1,0 +1,30 @@
+{
+ "history": "results/e8/si_check.jsonl",
+ "txns": {
+  "ok": 949,
+  "fail": 972,
+  "info": 0
+ },
+ "keys": 8,
+ "reads_checked": 1150,
+ "edges": 2662,
+ "has_final_read": true,
+ "cycle_components": {
+  "G0": 0,
+  "G1c": 0,
+  "G-single": 0,
+  "G2": 35
+ },
+ "anomaly_counts": {
+  "G2": 35
+ },
+ "examples": {
+  "G2": [
+   "T2423 -rw-> T2422 -rw-> T2423   (component of 5 txns)",
+   "T2349 -rw-> T2344 -ww-> T2361 -rw-> T2349   (component of 11 txns)",
+   "T2238 -rw-> T2239 -wr-> T2264 -rw-> T2238   (component of 5 txns)"
+  ]
+ },
+ "snapshot_isolation": "VALID",
+ "serializable": "INVALID"
+}
